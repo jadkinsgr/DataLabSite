@@ -1,0 +1,63 @@
+{
+  "name": "Data Lab",
+  "title": "Pricing · Healthcare Data on Azure + Databricks",
+  "effective": "Rates effective December 2026",
+  "contact": {
+    "location": "Grand Rapids, MI",
+    "email": "midatalabco@gmail.com",
+    "links": [
+      { "label": "midatalab.net", "url": "https://midatalab.net/" },
+      { "label": "Book a free call: cal.com/midatalab/30min", "url": "https://cal.com/midatalab/30min" },
+      { "label": "linkedin.com/company/midatalab", "url": "https://www.linkedin.com/company/midatalab/" }
+    ]
+  },
+  "stats": [
+    { "value": "20+", "label": "Integrations shipped" },
+    { "value": "14", "label": "Implementations" }
+  ],
+  "freeCall": {
+    "title": "Your first 30-minute strategy session is always free.",
+    "text": "A virtual meeting to talk through your data platform, your goals and where to start. No cost and no obligation. Book it at",
+    "link": { "label": "cal.com/midatalab/30min", "url": "https://cal.com/midatalab/30min" }
+  },
+  "summary": "Choose how involved you want me to be (advisory or hands-on development) and how you want to engage (ad hoc, by the week or by the month). The longer the commitment, the lower the effective hourly rate.",
+  "tracks": [
+    {
+      "name": "Advisory",
+      "tagline": "I guide; your team builds.",
+      "includes": [
+        "Platform strategy and Azure + Databricks architecture",
+        "Design and code reviews of your team's work",
+        "Migration roadmaps, governance and Unity Catalog design",
+        "Vendor and tooling evaluations"
+      ],
+      "tiers": [
+        { "label": "Ad hoc", "price": "$175", "unit": "/ hour", "detail": "Flat rate, billed by the full hour", "effective": "" },
+        { "label": "Weekly", "price": "$1,600", "unit": "/ week", "detail": "Up to 10 hours in one week", "effective": "≈ $160 / hour" },
+        { "label": "Monthly", "price": "$2,800", "unit": "/ month", "detail": "Up to 20 hours a month, ongoing retainer", "effective": "≈ $140 / hour" }
+      ]
+    },
+    {
+      "name": "Hands-on Development",
+      "tagline": "I build it with you, then hand you the keys.",
+      "includes": [
+        "On-prem to Azure + Databricks migrations",
+        "Pipelines for EHR, claims, lab, ADT and pharmacy data",
+        "Medallion data models, quality measures and dashboards",
+        "CI/CD, documentation and knowledge transfer to your team"
+      ],
+      "tiers": [
+        { "label": "Ad hoc", "price": "$150", "unit": "/ hour", "detail": "2-hour minimum, billed in 30-minute increments", "effective": "" },
+        { "label": "Weekly", "price": "$1,400", "unit": "/ week", "detail": "Up to 10 hours in one week", "effective": "≈ $140 / hour" },
+        { "label": "Monthly", "price": "$2,600", "unit": "/ month", "detail": "Up to 20 hours a month, ongoing retainer", "effective": "≈ $130 / hour" }
+      ]
+    }
+  ],
+  "terms": [
+    "Weekly and monthly engagements are invoiced at the start of each period. Ad hoc work is invoiced at the end of each month. Payment is due within 15 days.",
+    "Hours left unused in a weekly or monthly block do not carry over. Blocks are capped at the hours listed; extra work is scheduled into the next period.",
+    "Monthly engagements renew month to month. Either side can end one with 30 days' notice.",
+    "Fixed-price quotes are available for well-defined projects after a free strategy session.",
+    "Everything is built in your Azure tenant and your Databricks workspace. You own all code, data and documentation."
+  ]
+}

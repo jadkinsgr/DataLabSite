@@ -172,7 +172,7 @@
       border-bottom: 1px solid rgba(255,255,255,0.08); backdrop-filter: blur(14px);
       max-height: 0; overflow: hidden; opacity: 0; transition: max-height .3s ease, opacity .3s ease;
     }
-    nav .nav-links.is-open { max-height: 320px; opacity: 1; }
+    nav .nav-links.is-open { max-height: 380px; opacity: 1; }
     nav .nav-links a.nav-link { padding: 12px 8px; font-size: 15px; }
     nav .nav-links a.nav-cta { margin: 8px 0 0; text-align: center; justify-content: center; }
   }
@@ -311,6 +311,7 @@
       <a href="#outcomes" class="nav-link">Outcomes</a>
       <a href="#clients" class="nav-link">Clients</a>
       <a href="#stack" class="nav-link">Stack</a>
+      <a href="pricing.pdf" download="Data-Lab-Pricing.pdf" class="nav-link" title="Download rates for advisory and hands-on development (PDF)">Pricing ↓</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
     </div>
   </nav>
@@ -333,7 +334,6 @@
       <div id="hero-stats" style="display: flex; gap: clamp(20px, 4vw, 44px); flex-wrap: wrap;">
         <div><div class="stat-num" data-count-to="20" data-suffix="+" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); color: #f4f7f8; letter-spacing: -0.02em;">0</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85959c; margin-top: 3px;">INTEGRATIONS SHIPPED</div></div>
         <div><div class="stat-num" data-count-to="14" data-suffix="" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); color: #f4f7f8; letter-spacing: -0.02em;">0</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85959c; margin-top: 3px;">IMPLEMENTATIONS</div></div>
-        <div><div class="stat-num" data-count-to="95" data-suffix="%" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 34px); color: #f4f7f8; letter-spacing: -0.02em;">0</div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11.5px; letter-spacing: 0.04em; color: #85959c; margin-top: 3px;">CLIENT RETENTION</div></div>
       </div>
     </div>
   </header>
@@ -404,7 +404,7 @@
         <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10m0 0-3.5-3.5M12 13l3.5-3.5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></div>
         <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: var(--primary-light); margin-bottom: 10px;">INGESTION</div>
         <h3 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px; color: #eef2f3; margin: 0 0 12px;">Flexible Data Ingestion</h3>
-        <p style="font-size: 14.5px; line-height: 1.65; color: #a3b0b6; margin: 0 0 16px;">Pipelines supporting real-time and batch data movement from APIs, flat files, FHIR endpoints, and databases.</p>
+        <p style="font-size: 14.5px; line-height: 1.65; color: #a3b0b6; margin: 0 0 16px;">Pipelines supporting real-time and batch data movement from APIs, flat files, and databases.</p>
         <div style="display: flex; gap: 16px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.07);">
           <span style="display: inline-flex; align-items: center; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.03em; color: #79878d;"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--primary-light); box-shadow: 0 0 6px rgba(var(--primary-rgb),0.6);"></span>Advisory</span>
           <span style="display: inline-flex; align-items: center; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.03em; color: #79878d;"><span style="width: 6px; height: 6px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 6px rgba(var(--lime-rgb),0.6);"></span>Working sessions</span>
@@ -541,13 +541,16 @@
 
   <section id="clients" data-reveal style="position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 10px clamp(20px, 5vw, 64px) 70px;">
     <div style="border: 1px solid rgba(255,255,255,0.08); border-top: 1px solid rgba(var(--primary-rgb),0.35); border-radius: 22px; background: linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.012)); backdrop-filter: blur(12px); padding: 34px clamp(20px, 4vw, 46px) 38px;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; color: var(--primary-light); margin-bottom: 10px;">// TRUSTED BY HEALTHCARE LEADERS</div>
+      <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; color: var(--primary-light); margin-bottom: 10px;">// A FEW HEALTHCARE LEADERS WE'VE WORKED WITH</div>
       <h2 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(26px, 3.4vw, 38px); color: #f4f7f8; letter-spacing: -0.02em; margin: 0 0 30px;">Healthcare systems &amp; networks.</h2>
       <div style="display: flex; flex-wrap: wrap; gap: 14px;">
         <span class="client-chip">St. Luke's - Fountain Hill, PA</span>
         <span class="client-chip">Geisinger Health - Danville, PA</span>
         <span class="client-chip">Bon Secours Mercy Health - Cincinnati, OH</span>
         <span class="client-chip">Memorial Healthcare - Gulfport, MS</span>
+        <span class="client-chip">Baylor Scott &amp; White Health - Dallas, TX</span>
+        <span class="client-chip">Banner Health - Phoenix, AZ</span>
+        <span class="client-chip">CareMax - Miami, FL</span>
       </div>
     </div>
   </section>
@@ -577,7 +580,6 @@
         <div class="stack-col-label">Governance &amp; Standards</div>
         <div class="stack-col-chips">
           <span class="stack-chip">Unity Catalog</span>
-          <span class="stack-chip">FHIR</span>
         </div>
       </div>
       <div class="stack-col">
@@ -598,6 +600,7 @@
     <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;">
       <a href="mailto:midatalabco@gmail.com" class="contact-chip">✉ midatalabco@gmail.com</a>
       <a href="https://cal.com/midatalab/30min" target="_blank" rel="noopener" class="btn-primary" title="Introductory meeting for high-level strategy and idea session">Book an intro call →</a>
+      <a href="pricing.pdf" download="Data-Lab-Pricing.pdf" class="btn-secondary" title="Rates for advisory and hands-on development (PDF)">Download pricing ↓</a>
     </div>
     <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px;">
       <a href="https://www.linkedin.com/company/midatalab/" target="_blank" rel="noopener" class="contact-chip">LinkedIn</a>

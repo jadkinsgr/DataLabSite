@@ -15,6 +15,7 @@ This is being iterated on via GitHub Pages, now pointed at the `midatalab.net` p
 
 - `index.html` - the entire site (inline CSS/JS, inline SVG favicon)
 - `CNAME` - custom domain for GitHub Pages (`midatalab.net`)
+- `pricing.pdf` - downloadable rate sheet, linked from the nav ("Pricing") and the contact section. Generated from `pricing.json`: edit the JSON, then run `node scripts/build-pricing.mjs` (needs Node 18+ and Chrome or Edge)
 
 Brand assets (logos, intro/outro videos, music) and design files (brand tokens, slide/social/email templates) are not needed by the site and live in the `assets/` and `design/` folders of the `TheDataLab` repo.
 
