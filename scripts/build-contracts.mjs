@@ -85,7 +85,7 @@ function signatures() {
 
 function engagementSelection(track, dev) {
   const opts = track.tiers.map((t) => `<div class="opt"><span class="box"></span><span class="lbl">${esc(t.label)}</span>
-    <span><span class="price">${esc(t.price)} ${esc(t.unit)}</span> &middot; ${esc(t.detail)}${t.effective ? ` (${esc(t.effective)})` : ''}</span></div>`).join('');
+    <span><span class="price">${esc(t.price)} ${esc(t.unit)}</span> &middot; ${esc(t.detail)}${t.effective ? ` (${esc(t.effective)})` : ''}${t.label === 'Monthly' ? `<br>Hours per month selected (up to 40): ${blank(60)}` : ''}</span></div>`).join('');
   const fixed = dev ? `<div class="opt"><span class="box"></span><span class="lbl">Fixed price</span>
     <span><span class="price">$${blank(90)}</span> for the scope described below. Unless stated otherwise below, 50% is invoiced at signing and 50% on Acceptance of the final Deliverable.</span></div>` : '';
   return `${h2('chart', 'Engagement Selection')}
@@ -142,7 +142,7 @@ function agreement(kind) {
     : `Ad hoc work is billed at ${esc(adHoc.price)} per hour in one-hour increments, with any part of an hour billed as a full hour.`;
   const fees = [
     ['Fees', `Client will pay the fees for the engagement selected in the Engagement Selection, at the rates shown there. ${minimum}`],
-    ['Hour blocks', 'A weekly engagement covers up to 10 hours during the seven days beginning on the Start Date. A monthly engagement covers up to 20 hours in each monthly period, beginning on the Start Date and on the same day of each following month. Unused hours do not carry over and are not refunded. Work beyond a block\'s cap is scheduled into the next period, or, if Client approves in writing, billed at the ad hoc rate.'],
+    ['Hour blocks', 'A weekly engagement covers up to 10 hours during the seven days beginning on the Start Date. A monthly engagement covers the number of hours Client selects in the Engagement Selection, up to 40 hours, in each monthly period, beginning on the Start Date and on the same day of each following month. The monthly fee is the number of hours selected multiplied by the monthly engagement\'s hourly rate. Unused hours do not carry over and are not refunded. Work beyond a block\'s cap is scheduled into the next period, or, if Client approves in writing, billed at the ad hoc rate.'],
     ['Invoicing', `Weekly and monthly fees are invoiced in advance at the start of each period. Ad hoc work is invoiced at the end of each calendar month with a summary of hours.${dev ? ' Fixed-price fees are invoiced as stated in the Engagement Selection.' : ''} Invoices are due within fifteen (15) days of the invoice date. Payments are to be made to ${CONSULTANT}.`],
     ['Late payment', 'Overdue amounts bear interest at 1.5% per month or the highest rate allowed by law, whichever is lower. If any amount is more than fifteen (15) days past due, Consultant may suspend the Services after five (5) days\' written notice until the account is paid in full. Client will pay Consultant\'s reasonable costs of collecting overdue amounts, including attorneys\' fees.'],
     ['Disputed invoices', 'Client must notify Consultant in writing of any good-faith invoice dispute, with reasonable detail, within ten (10) days of the invoice date, and must pay the undisputed portion on time. Invoices not disputed within that period are deemed accepted.'],
